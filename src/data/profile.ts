@@ -143,17 +143,17 @@ export const PROFILE_DATA: ProfileData = {
       role: "Head of Data & AI",
       period: "Dec 2026 – Present",
       description: [
-        "Building an agentic RAG knowledge base.",
-        "Leading harness engineering, tooling, and memory for an AI-driven SDLC.",
-        "Designing agentic AI automation workflows.",
+        "Agentic RAG knowledge base",
+        "Harness engineering, tooling and memory for AI SDLC",
+        "Agentic AI automation workflow",
       ],
     },
     {
       company: "discovermarket",
       role: "Senior Data Engineer",
-      period: "May 2026 – Dec 2026",
+      period: "May 2026 – Present",
       description: [
-        "Joined an AI-first company to build data and AI platforms on AWS.",
+        "Starting my new career in this AI-first company.",
       ],
     },
     {
