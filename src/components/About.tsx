@@ -55,7 +55,7 @@ export function About() {
             className="space-y-4 md:space-y-6 order-1 md:order-2"
           >
             <div className="glass-strong rounded-2xl p-6 md:p-8">
-              <h3 className="text-xl md:text-2xl mb-4 text-[#3B9EFF]">Senior Data Engineer</h3>
+              <h3 className="text-xl md:text-2xl mb-4 text-[#3B9EFF]">{PROFILE_DATA.title}</h3>
               <p className="text-[#94A3B8] leading-relaxed text-sm md:text-base">
                 {PROFILE_DATA.about}
               </p>
