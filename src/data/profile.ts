@@ -65,7 +65,7 @@ export interface ProfileData {
 
 export const PROFILE_DATA: ProfileData = {
   name: "Kiet Lam",
-  title: "Senior Data Engineer",
+  title: "Head of Data & AI",
   tagline: "Turn your data into actionable insights!",
   avatarUrl: "profile.webp",
   contactEmail: "dylanlam0402@gmail.com",
@@ -105,6 +105,16 @@ export const PROFILE_DATA: ProfileData = {
       ],
     },
     {
+      category: "AI & Agentic Systems",
+      items: [
+        "Artificial Intelligence",
+        "Agentic RAG",
+        "Agentic Workflow Automation",
+        "AI Harness Engineering",
+        "AI Tooling & Memory",
+      ],
+    },
+    {
       category: "Cloud & Platforms",
       items: [
         "Snowflake",
@@ -129,9 +139,27 @@ export const PROFILE_DATA: ProfileData = {
   ],
   experience: [
     {
+      company: "discovermarket",
+      role: "Head of Data & AI",
+      period: "Dec 2026 – Present",
+      description: [
+        "Building an agentic RAG knowledge base.",
+        "Leading harness engineering, tooling, and memory for an AI-driven SDLC.",
+        "Designing agentic AI automation workflows.",
+      ],
+    },
+    {
+      company: "discovermarket",
+      role: "Senior Data Engineer",
+      period: "May 2026 – Dec 2026",
+      description: [
+        "Joined an AI-first company to build data and AI platforms on AWS.",
+      ],
+    },
+    {
       company: "Seven Peaks",
       role: "Senior Data Engineer",
-      period: "Jul 2023 – Present",
+      period: "Jul 2023 – Apr 2026",
       description: [
         "Served as a Data Architect, providing consultation and implementing Data Warehouse, Data Lake, and Data Lakehouse solutions for Thai SMEs.",
         "Designed and deployed a Data Lakehouse solution for Thailand's largest telecommunications provider.",
@@ -212,7 +240,7 @@ export const PROFILE_DATA: ProfileData = {
     },
   ],
   achievements: [
-    { value: 8, suffix: "+", label: "Years of Experience" },
+    { value: 9, suffix: "+", label: "Years of Experience" },
     { value: 100, suffix: "M+", label: "Transactions Migrated" },
     { value: 50, suffix: "K+", label: "Clients Migrated" },
   ],
